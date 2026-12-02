@@ -1,0 +1,6 @@
+{
+  "name": "PIXEL AGENCY",
+  "description": "Pixel Agency is a digital creative and technology agency building websites, mobile apps, UI/UX systems, AI automation, 2D/3D motion, and cinematic brand content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
